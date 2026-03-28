@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Furniture Clean Services</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f7fa;
+}
+
+/* Header */
+header {
+    background: #2c7be5;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Navigation */
+nav {
+    background: #1a5bb8;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: #e9f2ff;
+}
+
+.hero h1 {
+    font-size: 36px;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    background: #2c7be5;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Services */
+.services {
+    padding: 40px;
+    text-align: center;
+}
+
+.service-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Booking Form */
+.booking {
+    background: white;
+    padding: 40px;
+    text-align: center;
+}
+
+input, textarea {
+    width: 80%;
+    margin: 10px 0;
+    padding: 10px;
+}
+
+button.submit {
+    background: #2c7be5;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+
+/* Footer */
+footer {
+    background: #2c7be5;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🧼 Furniture Clean Services</h1>
+    <p>Professional Cleaning Services</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#services">Services</a>
+    <a href="#booking">Booking</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>We Make Your Space Shine ✨</h1>
+    <p>Reliable, affordable, and professional cleaning</p>
+    <button onclick="scrollToBooking()">Book Now</button>
+</section>
+
+<section id="services" class="services">
+    <h2>Our Services</h2>
+    <div class="service-box">
+        <div class="card">
+            <h3>🏠 Home Cleaning</h3>
+            <p>Regular and deep cleaning</p>
+        </div>
+        <div class="card">
+            <h3>🏢 Office Cleaning</h3>
+            <p>Keep your workplace spotless</p>
+        </div>
+        <div class="card">
+            <h3>🚚 Move Cleaning</h3>
+            <p>Move-in / Move-out service</p>
+        </div>
+    </div>
+</section>
+
+<section id="booking" class="booking">
+    <h2>Book a Cleaning</h2>
+    <form onsubmit="submitForm(event)">
+        <input type="text" placeholder="Your Name" required><br>
+        <input type="email" placeholder="Email" required><br>
+        <textarea placeholder="Your Address / Details"></textarea><br>
+        <button class="submit">Submit</button>
+    </form>
+</section>
+
+<footer id="contact">
+    <p>📞 Phone: 4379913250</p>
+    <p>📧 Email: shagashvilizura3@gmail.com</p>
+    <p>© 2026 CleanPro</p>
+</footer>
+
+<script>
+function scrollToBooking() {
+    document.getElementById("booking").scrollIntoView({behavior: "smooth"});
+}
+
+<script>
+window.location.href = "https://www.google.com";
+</script>
+
+function submitForm(event) {
+    event.preventDefault();
+    alert("✅ Your booking request has been sent!");
+}
+</script>
+
+</body>
+</html>
